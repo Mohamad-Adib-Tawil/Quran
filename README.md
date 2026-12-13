@@ -1,21 +1,33 @@
-# quran
+# Quran App
 
-A new Flutter project.
+A Flutter app for reading the Quran and playing surah recitations. The project
+includes an Arabic reading interface, a surah index, bookmarks, search, and
+saved reading preferences.
 
-## Documentation / التوثيق
+## Run locally
 
-- Arabic guide: [PROJECT_GUIDE_AR.md](./PROJECT_GUIDE_AR.md)
+Use Flutter with a bundled Dart SDK that satisfies `^3.10.3`, as declared in
+[`pubspec.yaml`](pubspec.yaml). Start an Android emulator or iOS simulator, or
+connect a device, then run these commands from the repository root.
 
-## Getting Started
+```sh
+flutter --version
+flutter pub get
+flutter devices
+flutter run
+```
 
-This project is a starting point for a Flutter application.
+If more than one device is available, pass its ID from `flutter devices` to
+`flutter run -d <device-id>`. Surah playback uses network URLs from
+[`assets/audio/audio_urls.json`](assets/audio/audio_urls.json).
 
-A few resources to get you started if this is your first Flutter project:
+## Development
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- [Arabic project guide](PROJECT_GUIDE_AR.md) covers the project structure,
+  dependency injection, reading interface, and audio flow.
+- Run `flutter analyze` and `flutter test` from the repository root.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# Quran
+## التوثيق
+
+اقرأ [دليل المشروع بالعربية](PROJECT_GUIDE_AR.md) للتعرّف على بنية التطبيق
+وطريقة عرض القرآن وتشغيل التلاوات.
