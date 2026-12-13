@@ -91,7 +91,7 @@
 
 ## الاعتمادات (pubspec.yaml)
 
-- Flutter SDK: `^3.10.3`.
+- Dart SDK: `^3.10.3` (يأتي ضمن Flutter).
 - الحزم:
   - `flutter_bloc`, `equatable`.
   - `just_audio`.
