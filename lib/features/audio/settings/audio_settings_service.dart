@@ -13,7 +13,7 @@ class AudioSettingsService {
   Future<void> saveSpeed(double v) async => _prefs.setDouble(_keySpeed, v);
 
   RepeatMode loadRepeat() {
-    final idx = _prefs.getInt(_keyRepeat) ?? 0;
+    final idx = _prefs.getInt(_keyRepeat) ?? RepeatMode.off.index;
     return RepeatMode.values[idx.clamp(0, RepeatMode.values.length - 1)];
   }
 
